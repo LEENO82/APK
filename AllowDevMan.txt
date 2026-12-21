@@ -1,2 +1,2 @@
 *
-- falco.myftp
+- falco.myftp.org
